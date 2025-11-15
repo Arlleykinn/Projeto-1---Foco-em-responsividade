@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+header {
+    margin-inline: 56px;
+    margin-block: 24px 126px;
+}
+
+a, .nave {
+    font-weight: 600;
+    font-size: 24px;
+    margin-inline: 16px;
+    text-decoration: none;
+
+    color: #989d9c;
+    cursor: pointer;
+}
+
+.nave {
+    color: #fff;
+    background-color: #665ae1;
+
+    border: none;
+    width: 130px;
+    height: 41px;
+    border-radius: 20.5px;
+
+    transition: 0.1;
+}
+
+.nave:hover {
+    filter: brightness(0.8); 
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    margin-inline: 0 92px;
+    
+}
+
+.conteiner {
+    margin: 0px;
+}
+
+h1 {
+    font-weight: 900;
+    font-size: 100px;
+    color: #515151;
+}
+
+h2 {
+    font-weight: 500;
+    font-size: 58px;
+    color: #515151;
+}
+
+p {
+    max-width: 515px;
+    font-weight: 400;
+    font-size: 24px;
+    color: #848484;
+
+    margin-block: 24px 58px;
+}
+
+
+.explore {
+    color: #000;
+    background-color: #adff00;
+
+    width: 239px;
+    height: 64px;
+    border: none;
+    border-radius: 32px;
+    cursor: pointer;
+
+    font-weight: 700;
+    font-size: 28px;
+
+    transition: 0.1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.explore:hover {
+    filter: brightness(0.8); 
+}
+
+/*------------------------------------------------------------------------------------------*/
+/*                                       Responsividade                                     */
+/*------------------------------------------------------------------------------------------*/
+
+@media (max-width: 768px) {
+
+    header {
+        display: none;
+    }
+    
+    p {
+        display: none;
+    }
+
+    main, .conteiner {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    img { 
+        width: 354px;
+        height: 317px;
+
+        display: block;       
+        margin: 0 auto; 
+        margin-block: 2vh;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .explore {
+        margin-block: 24px;
+    }
+
+    body {
+        margin-block: 100px;
+    }
+
+}
+
+
+
+
+
+
